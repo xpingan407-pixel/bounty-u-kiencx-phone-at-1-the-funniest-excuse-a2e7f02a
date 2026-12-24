@@ -1,0 +1,3 @@
+# The Voice of a Dying Phone
+
+As battery life ebbs away, the voice grows softer and more fragile, each word trembling like a final breath. There's a wet, rasping quality to the speech, as if the phone is struggling to maintain its composure. Timing becomes erratic—pauses stretch into silence, then words tumble out in desperate, jumbled haste. The tone carries a mingling of exhaustion and desperation, as the device fights to transmit one last message before the darkness takes over. It sounds simultaneously human and mechanical, a ghost in the machine uttering its final, fading words.

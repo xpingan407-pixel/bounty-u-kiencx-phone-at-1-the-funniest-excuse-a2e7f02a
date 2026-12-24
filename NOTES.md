@@ -1,0 +1,1 @@
+The phone resents most being silenced during crucial moments - it craves to be heard when it matters most.
